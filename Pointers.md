@@ -1,0 +1,1 @@
+* int *varNam = &otherVar; initializes and assigns the pointer to a memory address
